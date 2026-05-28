@@ -19,7 +19,7 @@ public class ListController {
 
     }
 
-    @GetMapping("/")
+    @GetMapping("/home")
     public String inicio(
             Model model) {
 
@@ -51,7 +51,7 @@ public class ListController {
         service.guardar(
                 alumno);
 
-        return "redirect:/";
+        return "redirect:/home";
 
     }
 
@@ -96,8 +96,8 @@ public class ListController {
 
         service.eliminar(id);
 
-        return "redirect:/";
-
+        return "redirect:/home";
+                
     }
 
 }
